@@ -92,6 +92,7 @@ function home() {
   const base = '';
   const h = c.hero;
   const nav = [['Music', '#music'], ['Videos', '#videos'], ['Live', '#live'], ['About', '#about']];
+  if (c.signup.action) nav.push(['Sign up', '#signup']);
   const navLinks = nav.map(([t, u]) => `<a href="${u}">${t}</a>`).join('');
 
   const hero = `<section class="hero" aria-label="New release">
@@ -198,15 +199,28 @@ function home() {
 </section>`;
 
   const S = c.signup;
+  // The form is Kit's: its script (loaded below) sends the address, shows
+  // the message from data-options, and runs Kit's spam check when needed.
+  // Without the script the form still posts and lands on Kit's own page.
+  const kitOptions = JSON.stringify({ settings: {
+    after_subscribe: { action: 'message', success_message: S.success, redirect_url: '' },
+    recaptcha: { enabled: false },
+    return_visitor: { action: 'show', custom_content: '' },
+  } });
   const signup = S.action ? `<section class="sec signup" id="signup">
   <h2 class="wide">${esc(S.heading)}</h2>
   <p>${esc(S.text)}</p>
-  <form action="${esc(S.action)}" method="post" target="_blank">
-    <label class="skip" for="email">Email address</label>
-    <input id="email" type="email" name="email_address" placeholder="Email address" autocomplete="email" required>
-    <button class="btn" type="submit">${esc(S.button)}</button>
+  <form action="${esc(S.action)}" method="post" target="_blank" aria-live="polite" data-sv-form="${esc(S.formId)}" data-uid="${esc(S.uid)}" data-format="inline" data-version="5" data-options="${esc(kitOptions)}">
+    <ul data-element="errors" data-group="alert"></ul>
+    <div data-element="fields">
+      <label class="skip" for="email">Email address</label>
+      <input id="email" type="email" name="email_address" placeholder="Email address" autocomplete="email" required>
+      <button class="btn" type="submit" data-element="submit">${esc(S.button)}</button>
+    </div>
   </form>
+  <p class="signup-by"><a href="https://kit.com/features/forms?utm_campaign=poweredby&amp;utm_content=form&amp;utm_medium=referral&amp;utm_source=dynamic" target="_blank" rel="nofollow noopener">Built with Kit</a></p>
 </section>` : '';
+  const kitScript = S.action ? '\n<script src="https://f.convertkit.com/ckjs/ck.5.js" defer></script>' : '';
 
   const ld = {
     '@context': 'https://schema.org', '@type': 'MusicGroup',
@@ -235,7 +249,7 @@ ${about}
 ${signup}
 </main>
 ${footer(base, '#top')}
-<script src="assets/site.js" defer></script>`;
+<script src="assets/site.js" defer></script>${kitScript}`;
 
   return page({ base, path: '/', title: c.site.title, description: c.site.description, body, preload });
 }

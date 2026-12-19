@@ -16,7 +16,9 @@ Change `hero` in `content.json` (title, line, listen link, video id) and add the
 
 ## Sign-up form
 
-The email sign-up section stays hidden until `signup.action` in `content.json` holds the form address from Kit.
+The email sign-up section runs on the Kit form "jbbrsh.com sign-up". In `content.json`, `signup.action`, `signup.formId` and `signup.uid` come from that form's embed code in Kit (Grow → Landing Pages & Forms → the form → Embed → HTML), and `signup.success` is the line shown after someone signs up. Empty `signup.action` to hide the section and its menu link.
+
+Kit's script (`ck.5.js`) sends the address and runs Kit's spam check. The "Built with Kit" link stays while the account is on Kit's free plan.
 
 ## What is where
 

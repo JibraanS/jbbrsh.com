@@ -120,7 +120,7 @@ a { color: inherit; }
   display: flex; gap: clamp(22px, 3vw, 40px);
   font-weight: 500; font-size: clamp(17px, 1.4vw, 20px);
 }
-.hero-nav a { text-decoration: none; padding: 4px 0; }
+.hero-nav a { text-decoration: none; padding: 4px 0; white-space: nowrap; }
 .hero-nav a:hover { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
 
 .mark { width: clamp(264px, 45vw, 700px); margin-left: -3px; }
@@ -161,7 +161,7 @@ a { color: inherit; }
       linear-gradient(0deg, #000 0%, rgba(0,0,0,0) 26%),
       linear-gradient(180deg, rgba(0,0,0,.66) 0%, rgba(0,0,0,0) 24%);
   }
-  .hero-nav { left: var(--pad); right: var(--pad); justify-content: flex-end; }
+  .hero-nav { left: var(--pad); right: var(--pad); justify-content: flex-end; gap: clamp(13px, 4.4vw, 22px); }
   .mark { width: min(80vw, 420px); }
   .actions .btn { flex: 1 1 auto; text-align: center; padding-left: 16px; padding-right: 16px; }
 }
@@ -261,9 +261,20 @@ a { color: inherit; }
 .about-text .btn { margin-top: 28px; }
 
 /* Sign-up */
-.signup { border-top: 1px solid var(--line); padding-top: var(--section); }
+/* Two classes, so this wins over `.sec + .sec { padding-top: 0 }`. */
+.sec.signup { border-top: 1px solid var(--line); padding-top: var(--section); }
 .signup p { color: var(--soft); margin-top: 12px; max-width: 30em; }
-.signup form { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; max-width: 620px; }
+.signup form { margin-top: 26px; max-width: 620px; }
+.signup [data-element="fields"] { display: flex; flex-wrap: wrap; gap: 12px; }
+/* Kit's script fills these two in: errors as list items, then the thank-you in place of the fields. */
+.signup [data-element="errors"]:not(:empty) { margin-bottom: 14px; }
+.signup [data-element="errors"] li,
+.signup [data-element="success"] { border-left: 2px solid var(--red); padding: 3px 0 1px 14px; }
+.signup [data-element="success"] { font-size: 1.16em; }
+.signup button[data-active] { opacity: .6; cursor: progress; }
+.signup .signup-by { margin-top: 16px; font-size: 0.86em; }
+.signup-by a { color: var(--mute); text-underline-offset: 0.25em; }
+.signup-by a:hover { color: var(--ink); }
 .signup input[type="email"] {
   flex: 1 1 260px; min-width: 0;
   background: #000; color: var(--ink); border: 2px solid var(--mute);

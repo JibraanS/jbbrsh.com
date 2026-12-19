@@ -202,10 +202,13 @@
     ]
   },
   "signup": {
-    "action": "",
+    "action": "https://app.kit.com/forms/10357106/subscriptions",
+    "formId": "10357106",
+    "uid": "d6712480fb",
     "heading": "Get the next drop first",
     "text": "New music and show dates by email, before they go anywhere else. No spam.",
-    "button": "Sign me up"
+    "button": "Sign me up",
+    "success": "Almost in. Check your email and confirm."
   },
   "socials": [
     {
