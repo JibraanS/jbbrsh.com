@@ -1,0 +1,4 @@
+# Original photos and the script that resizes them stay on the laptop.
+source/
+.DS_Store
+node_modules/

@@ -1,0 +1,365 @@
+{
+  "site": {
+    "domain": "jbbrsh.com",
+    "title": "jbbrsh: Bengali-American rapper and afrobeats artist",
+    "description": "Official site of jbbrsh, a Bengali-American rapper and afrobeats artist raised in Austin and based in Los Angeles. Hear the new EP, BE MINE? BANGERZ ONLY.",
+    "statement": "Bengali-American rapper and afrobeats artist. Raised in Austin, based in Los Angeles.",
+    "email": "jbbrshmusic@gmail.com",
+    "label": "Jibberish Records LLC",
+    "year": 2026
+  },
+  "hero": {
+    "title": "BE MINE? BANGERZ ONLY",
+    "line": "The new EP. Five tracks, out now.",
+    "listenLabel": "Listen now",
+    "listenUrl": "https://organicmm.lnk.to/BEMINEBANGERZONLY",
+    "watchLabel": "Watch Good Trouble",
+    "watchId": "WLRahTtUS1g",
+    "photoAlt": "jbbrsh at the door of a brick house at night, a red light glowing at his feet"
+  },
+  "music": {
+    "bangla": "গান",
+    "releases": [
+      {
+        "title": "BE MINE? BANGERZ ONLY",
+        "meta": "EP, 2026. Five tracks.",
+        "cover": "be-mine",
+        "url": "https://organicmm.lnk.to/BEMINEBANGERZONLY"
+      },
+      {
+        "title": "The Last Genre Bender",
+        "meta": "Album, 2026. 16 tracks.",
+        "cover": "last-genre-bender",
+        "url": "https://organicmm.lnk.to/TheLastGenreBender"
+      },
+      {
+        "title": "Right Now",
+        "meta": "Single with AYO SK3TCH, 2024. 221K streams.",
+        "cover": "right-now",
+        "url": "https://open.spotify.com/album/2cokK4aBrgonWjkARumzsZ"
+      },
+      {
+        "title": "Gulshan King",
+        "meta": "Single, 2022. 330K video views.",
+        "cover": "gulshan-king",
+        "url": "https://open.spotify.com/album/5jm8WMbS6FTKg29o5WLkDn"
+      },
+      {
+        "title": "Roster",
+        "meta": "Single, 2024. 138K streams.",
+        "cover": "roster",
+        "url": "https://open.spotify.com/album/0Py1A3o1UDLLzyv4LjpHVN"
+      },
+      {
+        "title": "My Dawg",
+        "meta": "Single, 2024. 79K streams.",
+        "cover": "my-dawg",
+        "url": "https://open.spotify.com/album/5XYRoMfvzCPJz8c9qPWgPh"
+      },
+      {
+        "title": "Villages",
+        "meta": "Single, 2024. 67K streams.",
+        "cover": "villages",
+        "url": "https://open.spotify.com/album/4egWwOL9vFJ7kj79YxFByl"
+      },
+      {
+        "title": "New Freedom",
+        "meta": "Single, 2024.",
+        "cover": "new-freedom",
+        "url": "https://open.spotify.com/album/4Y29I3yoMm5B9gRjcNSoJw"
+      }
+    ],
+    "moreText": "The rest of the catalogue, back to 2020, is on",
+    "more": [
+      {
+        "label": "Spotify",
+        "url": "https://open.spotify.com/artist/3NlvWt2HvnfYgyVDUVDPBG"
+      },
+      {
+        "label": "Apple Music",
+        "url": "https://music.apple.com/us/artist/jbbrsh/1638010625"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "id": "WLRahTtUS1g",
+      "title": "Good Trouble",
+      "meta": "Official video, 2026",
+      "embed": true
+    },
+    {
+      "id": "2esCFF2Jx_c",
+      "title": "Right Now",
+      "meta": "With AYO SK3TCH. Official video, 2025",
+      "embed": true
+    },
+    {
+      "id": "Kvf6OVyGGDY",
+      "title": "So Badly",
+      "meta": "With saumya. Official video, 2024",
+      "embed": true
+    },
+    {
+      "id": "ZUayNYLLLmk",
+      "title": "Gulshan King",
+      "meta": "With Atika Yamin, 2023. 330K views. Opens on YouTube",
+      "embed": false
+    }
+  ],
+  "live": {
+    "heading": "Live",
+    "caption": "South Padre Island, Texas. Spring break, March 2025.",
+    "photoAlt": "jbbrsh on stage, seen from behind, facing a beach packed with people at South Padre Island",
+    "stages": [
+      {
+        "what": "South Padre Island, Texas",
+        "detail": "Spring break beach stage, March 2025"
+      },
+      {
+        "what": "Austin, Texas",
+        "detail": "Showcases during SXSW week, 2025 and 2026"
+      },
+      {
+        "what": "The Observatory, Santa Ana",
+        "detail": "Support for Chris Travis, July 2025"
+      },
+      {
+        "what": "Also supported",
+        "detail": "Lil Mosey and D Savage"
+      }
+    ],
+    "bookLabel": "Book a show",
+    "sidePhotoAlt": "jbbrsh performing in Austin with his name on the screen behind him",
+    "sideCaption": "Austin, SXSW week, March 2025."
+  },
+  "screen": [
+    {
+      "name": "Nectar, by Jubilee",
+      "detail": "50 strangers swipe on each other. 18 million views.",
+      "url": "https://www.youtube.com/watch?v=LA6XoiVN1tk"
+    },
+    {
+      "name": "Jubilee",
+      "detail": "Steroids or Natural? Test Your Radar. 2.8 million views.",
+      "url": "https://www.youtube.com/watch?v=MD70KHJiEbA"
+    },
+    {
+      "name": "PopShift",
+      "detail": "Third Wheel: Jibraan and Vedika go on a blind date.",
+      "url": "https://www.youtube.com/watch?v=_T_9aqN7S5U"
+    },
+    {
+      "name": "Tubi",
+      "detail": "Date or Dip, 2026.",
+      "url": ""
+    },
+    {
+      "name": "Channel i",
+      "detail": "Taroka Kothon, August 2026.",
+      "url": "https://www.youtube.com/watch?v=w2SlPdMif6c"
+    }
+  ],
+  "press": [
+    {
+      "name": "Dhaka Tribune",
+      "detail": "The Bangladeshi diaspora's riffs of revolution. August 2025.",
+      "url": "https://www.dhakatribune.com/opinion/op-ed/389992/the-bangladeshi-diaspora%E2%80%99s-riffs-of-revolution"
+    },
+    {
+      "name": "Prove Magazine",
+      "detail": "Interview with Bengali-American rapper jbbrsh. May 2025.",
+      "url": "https://provemagazine.com/prove-magazine-interview-with-bengali-american-rapper-jbbrsh/"
+    },
+    {
+      "name": "The Clout Magazine",
+      "detail": "Jbbrsh is rewriting the rules of rap one Bengali sample at a time. May 2025.",
+      "url": "https://thecloutmagazine.com/jbbrsh-is-rewriting-the-rules-of-rap-one-bengali-sample-at-a-time/"
+    },
+    {
+      "name": "24Hip-Hop",
+      "detail": "jbbrsh, where two worlds collide in perfect harmony. May 2025.",
+      "url": "https://24hip-hop.com/jbbrsh-where-two-worlds-collide-in-perfect-harmony/"
+    },
+    {
+      "name": "24Hip-Hop",
+      "detail": "Rising Bengali-American Jibraan Siddiqi, also known as jbbrsh, is a rap star. May 2025.",
+      "url": "https://24hip-hop.com/rising-bengali-american-jibraan-siddiqi-also-known-as-jbbrsh-is-a-rap-star/"
+    },
+    {
+      "name": "Support Those That Support You",
+      "detail": "jbbrsh is the genre-bending desi voice redefining underground rap.",
+      "url": "https://sttsy.medium.com/jbbrsh-isthe-genre-bending-desi-voice-redefining-underground-rap-673d15fdff48"
+    }
+  ],
+  "about": {
+    "heading": "About",
+    "photoAlt": "jbbrsh sitting in a red-lit music room",
+    "paragraphs": [
+      "jbbrsh, said like \"jibberish\", is a Bengali-American rapper, singer and producer. He was born and raised in Austin, lives in Los Angeles, and his family comes from Chittagong.",
+      "Since 2018 he has released two albums, an EP and more than 40 singles, most of them self-produced and all on his own label, Jibberish Records. The songs move between rap, afrobeats and reggaeton, often over a Bengali sample. \"New Freedom\", his song about the 2024 uprising in Bangladesh, was featured in the Dhaka Tribune.",
+      "He also keeps turning up on dating shows. Jubilee, Tubi and PopShift have the footage."
+    ]
+  },
+  "signup": {
+    "action": "",
+    "heading": "Get the next drop first",
+    "text": "New music and show dates by email, before they go anywhere else. No spam.",
+    "button": "Sign me up"
+  },
+  "socials": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/jbbrsh/"
+    },
+    {
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@jbbrshtv"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@jbbrshTV"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/jbbrshmusic"
+    },
+    {
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/3NlvWt2HvnfYgyVDUVDPBG"
+    },
+    {
+      "label": "Apple Music",
+      "url": "https://music.apple.com/us/artist/jbbrsh/1638010625"
+    },
+    {
+      "label": "SoundCloud",
+      "url": "https://soundcloud.com/jbbrsh"
+    }
+  ],
+  "kit": {
+    "intro": "Bios, photos, links and contact for press, bookers and playlist editors.",
+    "facts": [
+      [
+        "Name",
+        "jbbrsh, pronounced \"jibberish\""
+      ],
+      [
+        "What he does",
+        "Rapper, singer, producer"
+      ],
+      [
+        "Based in",
+        "Los Angeles, California"
+      ],
+      [
+        "From",
+        "Austin, Texas. Family from Chittagong, Bangladesh"
+      ],
+      [
+        "Sound",
+        "Rap, afrobeats and reggaeton, often with Bengali samples"
+      ],
+      [
+        "Label",
+        "Jibberish Records, his own"
+      ],
+      [
+        "Latest EP",
+        "BE MINE? BANGERZ ONLY, September 2026, five tracks"
+      ],
+      [
+        "Latest album",
+        "The Last Genre Bender, February 2026, 16 tracks"
+      ],
+      [
+        "Most streamed song",
+        "\"Right Now\", 221K streams on Spotify"
+      ],
+      [
+        "Most watched video",
+        "\"Gulshan King\", 330K views on YouTube"
+      ],
+      [
+        "Biggest screen appearance",
+        "Nectar's \"50 strangers swipe on each other\", 18 million views"
+      ],
+      [
+        "Instagram",
+        "@jbbrsh, 31K followers"
+      ]
+    ],
+    "bios": [
+      {
+        "label": "Short, 40 words",
+        "text": [
+          "jbbrsh (\"jibberish\") is a Bengali-American rapper, singer and producer from Austin, now based in Los Angeles. He makes rap, afrobeats and reggaeton, often over Bengali samples, and releases it on his own label. His EP BE MINE? BANGERZ ONLY is out now."
+        ]
+      },
+      {
+        "label": "Medium, 100 words",
+        "text": [
+          "jbbrsh (\"jibberish\") is a Bengali-American rapper, singer and producer. Born and raised in Austin and now based in Los Angeles, with family roots in Chittagong, he makes rap, afrobeats and reggaeton, often built on Bengali samples.",
+          "He has released two albums, an EP and more than 40 singles since 2018 on his own label, Jibberish Records, and produces most of them himself. In 2026 he put out the album The Last Genre Bender and the EP BE MINE? BANGERZ ONLY. He has played South Padre Island's spring break and Austin during SXSW week, and has appeared on Jubilee, Tubi and PopShift."
+        ]
+      },
+      {
+        "label": "Long, 200 words",
+        "text": [
+          "jbbrsh (\"jibberish\") is a Bengali-American rapper, singer and producer. He was born and raised in Austin, Texas, lives in Los Angeles, and visits family in Chittagong, Bangladesh, most years. Those three places show up all over his music, which moves between rap, afrobeats and reggaeton and often sits on a Bengali sample.",
+          "He started releasing music in 2018 and has since put out two albums, an EP and more than 40 singles on his own label, Jibberish Records, producing most of the songs himself. \"Right Now\" is his most streamed song. \"Gulshan King\", filmed in Bangladesh, is his most watched video. \"New Freedom\", written about the 2024 uprising in Bangladesh, was featured in a Dhaka Tribune piece on the diaspora's protest music.",
+          "2026 brought a 16-track album, The Last Genre Bender, in February, and a five-track EP, BE MINE? BANGERZ ONLY, in September, which includes \"Good Trouble\".",
+          "On stage he has played the spring break beach stage at South Padre Island and showcases in Austin during SXSW week, and has supported Chris Travis, Lil Mosey and D Savage. Off stage he is a regular on dating shows, with appearances on Jubilee, Nectar, Tubi's Date or Dip and PopShift."
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "name": "Good Trouble",
+        "detail": "From BE MINE? BANGERZ ONLY. Official video.",
+        "url": "https://www.youtube.com/watch?v=WLRahTtUS1g"
+      },
+      {
+        "name": "Right Now",
+        "detail": "With AYO SK3TCH. His most streamed song, 221K on Spotify.",
+        "url": "https://open.spotify.com/album/2cokK4aBrgonWjkARumzsZ"
+      },
+      {
+        "name": "Gulshan King",
+        "detail": "With Atika Yamin. Filmed in Bangladesh, 330K views on YouTube.",
+        "url": "https://www.youtube.com/watch?v=ZUayNYLLLmk"
+      }
+    ],
+    "photos": [
+      {
+        "file": "jbbrsh-night-house",
+        "label": "Night, brick house. Landscape."
+      },
+      {
+        "file": "jbbrsh-red-couch",
+        "label": "Red couch. Landscape."
+      },
+      {
+        "file": "jbbrsh-terrace",
+        "label": "Terrace at night. Landscape."
+      },
+      {
+        "file": "jbbrsh-music-room",
+        "label": "Music room. Portrait."
+      },
+      {
+        "file": "jbbrsh-cyan-wall",
+        "label": "Blue wall. Portrait."
+      },
+      {
+        "file": "jbbrsh-live-south-padre",
+        "label": "Live, South Padre Island. Landscape."
+      }
+    ]
+  },
+  "quote": {
+    "text": "Where many artists pick a lane, jbbrsh builds a bridge.",
+    "source": "24Hip-Hop",
+    "url": "https://24hip-hop.com/jbbrsh-where-two-worlds-collide-in-perfect-harmony/"
+  }
+}
