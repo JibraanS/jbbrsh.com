@@ -335,6 +335,8 @@ writeFileSync(join(out, '404.html'), notFound());
 writeFileSync(join(out, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
 writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${origin}/</loc></url></urlset>\n`);
 writeFileSync(join(out, '.nojekyll'), '');
+// GitHub Pages reads the custom domain from this file.
+writeFileSync(join(out, 'CNAME'), c.site.domain + '\n');
 copyFileSync(join(root, 'src/site.css'), join(out, 'assets/site.css'));
 copyFileSync(join(root, 'src/site.js'), join(out, 'assets/site.js'));
 console.log('Built docs/');
