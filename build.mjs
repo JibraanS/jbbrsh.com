@@ -107,7 +107,7 @@ function home() {
     <h1 class="mark">${mark(true)}</h1>
     <p class="release-title wide">${esc(h.title)}</p>
     <p class="release-line">${esc(h.line)}</p>
-    <p class="actions"><a class="btn" href="${esc(h.listenUrl)}"${ext(h.listenUrl)}>${esc(h.listenLabel)}</a><a class="btn ghost" href="https://www.youtube.com/watch?v=${h.watchId}" data-play="${h.watchId}"${ext('https:')}>${esc(h.watchLabel)}</a></p>
+    <p class="actions"><a class="btn" href="${esc(h.listenUrl)}"${ext(h.listenUrl)}>${esc(h.listenLabel)}</a><a class="btn ghost" href="https://www.youtube.com/watch?v=${h.watchId}"${ext('https:')}>${esc(h.watchLabel)}</a></p>
   </div>
 </section>`;
 

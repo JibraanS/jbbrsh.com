@@ -24,6 +24,6 @@ Kit's script (`ck.5.js`) sends the address and runs Kit's spam check. The "Built
 
 - `content.json`: all words and links
 - `build.mjs`: turns the content into the pages in `docs`
-- `src/site.css`, `src/site.js`: styles and the small script for the video player
+- `src/site.css`, `src/site.js`: styles, and the small script for the video player and the motion on scroll (switched off for visitors who ask their device for reduced motion)
 - `src/wordmark.json`: the wordmark as a vector path
 - `docs/`: the built site. Do not edit `docs/*.html` by hand; the build overwrites them.
