@@ -167,27 +167,32 @@
   "press": [
     {
       "name": "Dhaka Tribune",
-      "detail": "The Bangladeshi diaspora's riffs of revolution. August 2025.",
+      "detail": "The Bangladeshi diaspora's riffs of revolution.",
       "url": "https://www.dhakatribune.com/opinion/op-ed/389992/the-bangladeshi-diaspora%E2%80%99s-riffs-of-revolution"
     },
     {
+      "name": "24Hip-Hop",
+      "detail": "jbbrsh, where two worlds collide in perfect harmony.",
+      "url": "https://24hip-hop.com/jbbrsh-where-two-worlds-collide-in-perfect-harmony/"
+    },
+    {
       "name": "Prove Magazine",
-      "detail": "Interview with Bengali-American rapper jbbrsh. May 2025.",
+      "detail": "Interview with Bengali-American rapper jbbrsh.",
       "url": "https://provemagazine.com/prove-magazine-interview-with-bengali-american-rapper-jbbrsh/"
     },
     {
+      "name": "Rolling Hype",
+      "detail": "jbbrsh, finding rhythm in the space between cultures.",
+      "url": "https://rollinghype.com/jbbrsh-finding-rhythm-in-the-space-between-cultures/"
+    },
+    {
       "name": "The Clout Magazine",
-      "detail": "Jbbrsh is rewriting the rules of rap one Bengali sample at a time. May 2025.",
+      "detail": "Jbbrsh is rewriting the rules of rap one Bengali sample at a time.",
       "url": "https://thecloutmagazine.com/jbbrsh-is-rewriting-the-rules-of-rap-one-bengali-sample-at-a-time/"
     },
     {
       "name": "24Hip-Hop",
-      "detail": "jbbrsh, where two worlds collide in perfect harmony. May 2025.",
-      "url": "https://24hip-hop.com/jbbrsh-where-two-worlds-collide-in-perfect-harmony/"
-    },
-    {
-      "name": "24Hip-Hop",
-      "detail": "Rising Bengali-American Jibraan Siddiqi, also known as jbbrsh, is a rap star. May 2025.",
+      "detail": "Rising Bengali-American Jibraan Siddiqi, also known as jbbrsh, is a rap star.",
       "url": "https://24hip-hop.com/rising-bengali-american-jibraan-siddiqi-also-known-as-jbbrsh-is-a-rap-star/"
     },
     {
