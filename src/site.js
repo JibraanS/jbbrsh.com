@@ -43,10 +43,11 @@
 
     // sign: headings flicker on like the wordmark. lamp: pictures come up out
     // of the dark. rise: text settles into place. line: the red rule draws.
+    // The sign-up form stays out of it, so the field is ready to type in at once.
     tag('.sec h2, .live-cap h2, .foot-mark', 'sign');
     tag('.grid .rel, .vgrid .video, .live-side, .about-photo', 'lamp');
     tag('.sec-note, .live-cap p, .stages li, .live-body .btn, .list li, .pull-by, ' +
-        '.about-text p, .about-text .btn, .signup > p, .signup form', 'rise');
+        '.about-text p, .about-text .btn, .signup > p', 'rise');
     tag('.who', 'line');
 
     // The two big lines of type light up a word at a time as they cross the screen.

@@ -213,8 +213,7 @@ function home() {
   <form action="${esc(S.action)}" method="post" target="_blank" aria-live="polite" data-sv-form="${esc(S.formId)}" data-uid="${esc(S.uid)}" data-format="inline" data-version="5" data-options="${esc(kitOptions)}">
     <ul data-element="errors" data-group="alert"></ul>
     <div data-element="fields">
-      <label class="skip" for="email">Email address</label>
-      <input id="email" type="email" name="email_address" placeholder="Email address" autocomplete="email" required>
+      <input id="email" type="email" name="email_address" aria-label="Email address" placeholder="Email address" autocomplete="email" required>
       <button class="btn" type="submit" data-element="submit">${esc(S.button)}</button>
     </div>
   </form>
